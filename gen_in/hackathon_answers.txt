@@ -1,0 +1,30 @@
+MCQ ANSWERS
+1. Chennai
+2. Mexican
+3. > 2000
+4. 4.6 – 5.0
+5. Chennai
+6. Chinese
+7. 50%
+8. Ruchi Foods Chinese
+9. Gold + Italian cuisine
+10. Q3 (Jul–Sep)
+
+NUMERICAL
+11. 4987
+12. 1889367
+13. 2883
+14. 797.15
+15. 3374
+16. 1337
+
+FILL-IN-BLANK
+17. user_id
+18. SQL
+19. 10000
+20. NaN
+21. merge
+22. users.json
+23. restaurant_id
+24. cuisine
+25. multiple times
